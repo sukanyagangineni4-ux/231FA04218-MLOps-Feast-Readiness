@@ -1,0 +1,5 @@
+feast
+pandas
+pyarrow
+scikit-learn
+numpy
